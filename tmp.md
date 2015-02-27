@@ -19,7 +19,7 @@ a_list 정렬됐다 <b>란</b>:
             <b>False</b> <b>갖고나가</b>
     <b>True</b> <b>갖고나가</b>
 
-my_list = [3, 1, 4, 1, 5, 9]
+my_list := [3, 1, 4, 1, 5, 9]
 my_list 퀵정렬해
 my_list <b>출력해</b>
 </pre>
